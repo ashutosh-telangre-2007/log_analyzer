@@ -1,0 +1,243 @@
+2026-11-27T09:36:51.098226+00:00 Ubuntu systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2026-11-27T09:36:51.405299+00:00 Ubuntu kernel: audit: type=1400 audit(1795772211.401:257): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=2755 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=60578 ouid=0
+2026-11-27T09:36:52.418178+00:00 Ubuntu systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2026-11-27T09:39:08.013492+00:00 Ubuntu kernel: audit: type=1400 audit(1795772348.010:265): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=3682 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-11-27T09:39:09.402296+00:00 Ubuntu ubuntu-insights[3655]: 2026/11/27 09:39:09 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-11-27T09:39:09.941798+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:09.945758+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:09.948205+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:09.953516+00:00 Ubuntu gnome-shell[3999]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-27T09:39:11.677511+00:00 Ubuntu gnome-session-service[3957]: Could not create transient scope for PID 4146: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-11-27T09:39:12.128779+00:00 Ubuntu gsd-keyboard[4131]: g_variant_unref: assertion 'value != NULL' failed
+2026-11-27T09:39:12.203070+00:00 Ubuntu gsd-sharing[4199]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-27T09:39:13.231229+00:00 Ubuntu gsd-usb-protection[4220]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-27T09:39:13.385150+00:00 Ubuntu gsd-media-keys[4133]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-27T09:39:13.385668+00:00 Ubuntu gsd-media-keys[4133]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-27T09:39:13.436791+00:00 Ubuntu systemd[1612]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-27T09:39:13.570777+00:00 Ubuntu gnome-shell[4368]: Failed to initialize glamor, falling back to sw
+2026-11-27T09:39:13.660802+00:00 Ubuntu kernel: audit: type=1400 audit(1795772353.658:275): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=4520 comm="fusermount3" flags="rw, rprivate"
+2026-11-27T09:39:14.942965+00:00 Ubuntu gsd-xsettings[4642]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-11-27T09:39:15.665187+00:00 Ubuntu systemd[1612]: mpris-proxy.service: Failed with result 'exit-code'.
+2026-11-27T09:39:16.303348+00:00 Ubuntu org.freedesktop.FileManager1[4877]: Failed to register: Unable to acquire bus name 'org.gnome.Nautilus'
+2026-11-27T09:39:19.093403+00:00 Ubuntu snapd-desktop-i[4999]: Failed to open display
+2026-11-27T09:39:19.101909+00:00 Ubuntu systemd[3620]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-11-27T09:39:54.136161+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T09:39:54.136787+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-27T09:39:54.137021+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T09:39:54.161540+00:00 Ubuntu org.gnome.Ptyxis[5238]: MESA: error: ZINK: failed to choose pdev
+2026-11-27T09:39:54.162804+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:40:10.162595+00:00 Ubuntu google-chrome.desktop[5329]: [5373:5373:1127/094010.161472:ERROR:media/gpu/vaapi/vaapi_wrapper.cc:1793] vaInitialize failed: unknown libva error
+2026-11-27T09:40:10.932236+00:00 Ubuntu google-chrome.desktop[5329]: [5436:9:1127/094010.931015:ERROR:gpu/ipc/client/command_buffer_proxy_impl.cc:277] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+2026-11-27T09:44:44.824689+00:00 Ubuntu google-chrome.desktop[5844]: [5887:5887:1127/094444.818599:ERROR:media/gpu/vaapi/vaapi_wrapper.cc:1793] vaInitialize failed: unknown libva error
+2026-11-27T09:44:45.828510+00:00 Ubuntu google-chrome.desktop[5844]: [5951:9:1127/094445.825790:ERROR:gpu/ipc/client/command_buffer_proxy_impl.cc:277] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+2026-11-27T09:51:20.895245+00:00 Ubuntu update-notifier[4163]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+2026-11-27T09:51:20.934507+00:00 Ubuntu update-notifier[4163]: message repeated 2 times: [ gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed]
+2026-11-27T09:51:22.743578+00:00 Ubuntu gnome-shell[3999]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+2026-11-27T09:51:27.497209+00:00 Ubuntu gnome-shell[3999]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T09:51:27.510277+00:00 Ubuntu gnome-shell[3999]: message repeated 2 times: [ Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)]
+2026-11-27T09:51:31.198860+00:00 Ubuntu gnome-shell[3999]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T10:04:28.695482+00:00 Ubuntu apt.systemd.daily[6694]: The URI http://security.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_7.0.0-43.43_amd64.deb failed to download, aborting
+2026-11-27T10:21:23.828551+00:00 Ubuntu google-chrome.desktop[7477]: [7521:7521:1127/102123.826215:ERROR:media/gpu/vaapi/vaapi_wrapper.cc:1793] vaInitialize failed: unknown libva error
+2026-11-27T10:21:24.686961+00:00 Ubuntu google-chrome.desktop[7477]: [7582:9:1127/102124.684509:ERROR:gpu/ipc/client/command_buffer_proxy_impl.cc:277] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+2026-11-27T10:42:17.410521+00:00 Ubuntu update-notifier[4163]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+2026-11-27T10:42:17.481862+00:00 Ubuntu update-notifier[4163]: message repeated 2 times: [ gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed]
+2026-11-27T10:42:18.232895+00:00 Ubuntu gnome-shell[3999]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+2026-11-27T10:42:40.102155+00:00 Ubuntu gnome-shell[3999]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T11:06:58.586359+00:00 Ubuntu update-notifier[4163]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+2026-11-27T11:06:58.614518+00:00 Ubuntu update-notifier[4163]: message repeated 2 times: [ gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed]
+2026-11-27T11:13:02.886054+00:00 Ubuntu gnome-shell[3999]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T11:13:03.239732+00:00 Ubuntu gnome-shell[3999]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T11:47:12.552439+00:00 Ubuntu systemd[1]: Stopped update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-11-27T11:47:14.494273+00:00 Ubuntu systemd[3620]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1000.slice/user@1000.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-27T11:47:15.617293+00:00 Ubuntu fwupd[7171]: 11:47:15.614 FuPluginUpower       failed to query lid state
+2026-11-27T11:47:15.628017+00:00 Ubuntu fwupd[7171]: 11:47:15.622 FuPluginUpower       failed to query lid state
+2026-11-27T15:27:50.966961+00:00 Ubuntu systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2026-11-27T15:27:50.966968+00:00 Ubuntu systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2026-11-27T15:27:50.966982+00:00 Ubuntu systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2026-11-27T15:27:50.990603+00:00 Ubuntu systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2026-11-27T15:27:50.990638+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2026-11-27T15:27:50.990644+00:00 Ubuntu systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2026-11-27T15:27:50.990673+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2026-11-27T15:27:50.990696+00:00 Ubuntu systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2026-11-27T15:27:50.990711+00:00 Ubuntu systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2026-11-27T15:27:50.990717+00:00 Ubuntu systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2026-11-27T15:27:50.990746+00:00 Ubuntu systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2026-11-27T15:27:50.990755+00:00 Ubuntu systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2026-11-27T15:27:51.421929+00:00 Ubuntu kernel: vboxguest: module verification failed: signature and/or required key missing - tainting kernel
+2026-11-27T15:28:04.151576+00:00 Ubuntu systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+2026-11-27T15:28:10.820674+00:00 Ubuntu alsactl[1351]: alsa-lib main.c:1804:(snd_use_case_mgr_open) [error.ucm] failed to import hw:0 use case configuration -2
+2026-11-27T15:28:11.889585+00:00 Ubuntu systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+2026-11-27T15:28:12.471288+00:00 Ubuntu NetworkManager[1100]: <info>  [1795793292.4635] failed to open /run/network/ifstate
+2026-11-27T15:28:14.598911+00:00 Ubuntu systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-11-27T15:28:24.479170+00:00 Ubuntu wireplumber[1716]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-27T15:28:35.110937+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:28:35.122982+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:28:35.143130+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:28:35.176459+00:00 Ubuntu gnome-shell[2020]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-27T15:28:37.970925+00:00 Ubuntu colord[2061]: failed to get edid data: EDID length is too small
+2026-11-27T15:28:42.153516+00:00 Ubuntu gsd-sharing[2118]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-27T15:28:44.003520+00:00 Ubuntu gsd-usb-protection[2126]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-27T15:28:44.122123+00:00 Ubuntu gsd-media-keys[2111]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-27T15:28:44.123507+00:00 Ubuntu gsd-media-keys[2111]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-27T15:31:05.197530+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.200071+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.201567+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.208058+00:00 Ubuntu gnome-shell[3104]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-27T15:31:06.770880+00:00 Ubuntu gnome-session-service[3077]: Could not create transient scope for PID 3252: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-11-27T15:31:06.786131+00:00 Ubuntu gnome-session-service[3077]: Could not create transient scope for PID 3259: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-11-27T15:31:07.228451+00:00 Ubuntu gsd-keyboard[3249]: g_variant_unref: assertion 'value != NULL' failed
+2026-11-27T15:31:07.309319+00:00 Ubuntu gsd-sharing[3278]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-27T15:31:08.445226+00:00 Ubuntu gsd-usb-protection[3308]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-27T15:31:08.641916+00:00 Ubuntu gsd-media-keys[3255]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-27T15:31:08.642109+00:00 Ubuntu gsd-media-keys[3255]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-27T15:31:08.684424+00:00 Ubuntu systemd[1569]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-27T15:31:08.806516+00:00 Ubuntu kernel: audit: type=1400 audit(1795793468.803:262): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3620 comm="fusermount3" flags="rw, rprivate"
+2026-11-27T15:31:09.032689+00:00 Ubuntu gnome-shell[3460]: Failed to initialize glamor, falling back to sw
+2026-11-27T15:31:10.110553+00:00 Ubuntu gsd-xsettings[3850]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-11-27T15:31:10.982001+00:00 Ubuntu systemd[1569]: mpris-proxy.service: Failed with result 'exit-code'.
+2026-11-27T15:31:13.591075+00:00 Ubuntu snapd-desktop-i[4092]: Failed to open display
+2026-11-27T15:31:13.621793+00:00 Ubuntu systemd[2755]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-11-27T15:31:22.009554+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T15:31:22.010709+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-27T15:31:22.010774+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T15:31:22.039347+00:00 Ubuntu org.gnome.Ptyxis[4227]: MESA: error: ZINK: failed to choose pdev
+2026-11-27T15:31:22.039448+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:32:11.411634+00:00 Ubuntu kernel: audit: type=1400 audit(1795793531.407:268): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=4339 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-11-27T15:32:12.102816+00:00 Ubuntu systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2026-11-27T15:32:12.263785+00:00 Ubuntu systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2026-11-27T15:48:29.080680+00:00 Ubuntu NetworkManager[1100]: ((../src/libnm-systemd-core/src/libsystemd/sd-event/sd-event.c:4488)): assertion '<dropped>' failed
+2026-11-27T15:50:32.547365+00:00 Ubuntu update-notifier[3267]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+2026-11-27T15:50:32.569642+00:00 Ubuntu update-notifier[3267]: message repeated 2 times: [ gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed]
+2026-11-27T15:50:33.639726+00:00 Ubuntu gnome-shell[3104]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+2026-11-27T16:09:12.174392+00:00 Ubuntu kernel: systemd[1]: snapd.service: Failed with result 'watchdog'.
+2026-11-27T16:09:21.738480+00:00 Ubuntu kernel: systemd[1]: systemd-resolved.service: Failed with result 'watchdog'.
+2026-11-27T16:09:25.022279+00:00 Ubuntu kernel: systemd[1]: systemd-journald.service: Failed with result 'watchdog'.
+2026-11-27T16:09:27.127152+00:00 Ubuntu systemd[1]: systemd-oomd.service: Failed with result 'watchdog'.
+2026-11-27T16:09:30.630210+00:00 Ubuntu systemd[1]: systemd-udevd.service: Failed with result 'watchdog'.
+2026-11-27T16:40:34.660222+00:00 Ubuntu gnome-shell[3104]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T16:40:34.825862+00:00 Ubuntu gnome-shell[3104]: message repeated 2 times: [ Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)]
+2026-11-27T16:40:45.131736+00:00 Ubuntu gnome-shell[3104]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-27T16:40:48.856844+00:00 Ubuntu systemd[2755]: update-notifier-crash.service: Failed with result 'exit-code'.
+2026-11-27T16:40:48.861250+00:00 Ubuntu systemd[2755]: Failed to start update-notifier-crash.service - Notification regarding a crash report.
+2026-11-27T16:41:57.574956+00:00 Ubuntu systemd[1]: Stopped update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-11-27T16:41:57.771303+00:00 Ubuntu systemd[2755]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1000.slice/user@1000.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-27T16:41:57.873160+00:00 Ubuntu gdm3: Gdm: Failed to list cached users: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.6 was not provided by any .service files
+2026-11-27T16:41:58.519260+00:00 Ubuntu systemd[1]: gdm.service: Failed with result 'exit-code'.
+2026-11-27T16:41:58.522820+00:00 Ubuntu systemd[1]: gdm.service: Failed to enqueue OnFailure=plymouth-quit.service job, ignoring: Transaction for plymouth-quit.service/start is destructive (plymouth-switch-root-initramfs.service has 'start' job queued, but 'stop' is included in transaction).
+2026-11-27T16:41:58.691253+00:00 Ubuntu fwupd[4964]: 16:41:58.688 FuPluginUpower       failed to query lid state
+2026-11-27T16:41:58.698260+00:00 Ubuntu fwupd[4964]: 16:41:58.697 FuPluginUpower       failed to query lid state
+2026-11-27T16:41:58.788021+00:00 Ubuntu kernel: audit: type=1400 audit(1795797718.775:275): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=5424 comm="fusermount3" flags="rw, rprivate"
+2026-11-28T12:08:00.478824+00:00 Ubuntu systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2026-11-28T12:08:00.478827+00:00 Ubuntu systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.478830+00:00 Ubuntu systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2026-11-28T12:08:00.478831+00:00 Ubuntu systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.478834+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2026-11-28T12:08:00.478837+00:00 Ubuntu systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.478839+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2026-11-28T12:08:00.478841+00:00 Ubuntu systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.478845+00:00 Ubuntu systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2026-11-28T12:08:00.478846+00:00 Ubuntu systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.478848+00:00 Ubuntu systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2026-11-28T12:08:00.478850+00:00 Ubuntu systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2026-11-28T12:08:00.481522+00:00 Ubuntu kernel: KHO: Failed to reserve lowmem scratch buffer
+2026-11-28T12:08:00.481522+00:00 Ubuntu kernel: KHO: Failed to reserve scratch area, disabling kexec handover
+2026-11-28T12:08:00.482583+00:00 Ubuntu kernel: vboxguest: module verification failed: signature and/or required key missing - tainting kernel
+2026-11-28T12:08:01.587900+00:00 Ubuntu systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+2026-11-28T12:08:01.667713+00:00 Ubuntu NetworkManager[1117]: <info>  [1795867681.6671] failed to open /run/network/ifstate
+2026-11-28T12:08:02.060490+00:00 Ubuntu systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-11-28T12:08:02.520146+00:00 Ubuntu systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+2026-11-28T12:08:02.757042+00:00 Ubuntu alsactl[1460]: alsa-lib main.c:1804:(snd_use_case_mgr_open) [error.ucm] failed to import hw:0 use case configuration -2
+2026-11-28T12:08:05.017504+00:00 Ubuntu wireplumber[1927]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-28T12:08:07.468092+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:07.471290+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:07.473989+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:07.479439+00:00 Ubuntu gnome-shell[2075]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-28T12:08:08.451488+00:00 Ubuntu colord[2116]: failed to get edid data: EDID length is too small
+2026-11-28T12:08:09.570782+00:00 Ubuntu gsd-sharing[2172]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-28T12:08:12.257306+00:00 Ubuntu gsd-usb-protection[2177]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-28T12:08:12.338341+00:00 Ubuntu gsd-media-keys[2168]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-28T12:08:12.344438+00:00 Ubuntu gsd-media-keys[2168]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-28T12:08:26.039426+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.041612+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.044126+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.050597+00:00 Ubuntu gnome-shell[3121]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-28T12:08:27.591135+00:00 Ubuntu gnome-session-service[3103]: Could not create transient scope for PID 3280: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-11-28T12:08:27.911687+00:00 Ubuntu gsd-keyboard[3266]: g_variant_unref: assertion 'value != NULL' failed
+2026-11-28T12:08:28.623901+00:00 Ubuntu gsd-sharing[3291]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-28T12:08:29.392426+00:00 Ubuntu gsd-media-keys[3271]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-28T12:08:29.393398+00:00 Ubuntu gsd-media-keys[3271]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-28T12:08:29.655824+00:00 Ubuntu gsd-usb-protection[3311]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-28T12:08:31.728669+00:00 Ubuntu systemd[1749]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-28T12:08:32.293245+00:00 Ubuntu systemd[1749]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-28T12:08:32.294842+00:00 Ubuntu systemd[1749]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-11-28T12:08:32.295487+00:00 Ubuntu kernel: audit: type=1400 audit(1795867712.292:262): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=3698 comm="fusermount3" flags="rw, rprivate"
+2026-11-28T12:08:38.955403+00:00 Ubuntu systemd[1749]: mpris-proxy.service: Failed with result 'exit-code'.
+2026-11-28T12:08:43.065213+00:00 Ubuntu gnome-shell[3508]: Failed to initialize glamor, falling back to sw
+2026-11-28T12:08:44.795530+00:00 Ubuntu snapd-desktop-i[3761]: Failed to open display
+2026-11-28T12:08:44.920164+00:00 Ubuntu systemd[2782]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-11-28T12:08:47.185095+00:00 Ubuntu gsd-xsettings[4015]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-11-28T12:12:21.933842+00:00 Ubuntu google-chrome.desktop[4423]: [4468:4468:1128/121221.930018:ERROR:media/gpu/vaapi/vaapi_wrapper.cc:1793] vaInitialize failed: unknown libva error
+2026-11-28T12:13:00.130979+00:00 Ubuntu systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2026-11-28T12:13:00.326359+00:00 Ubuntu kernel: audit: type=1400 audit(1795867980.323:268): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=4755 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+2026-11-28T12:13:00.859913+00:00 Ubuntu systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2026-11-28T12:13:05.315565+00:00 Ubuntu systemd[2782]: update-notifier-crash.service: Failed with result 'exit-code'.
+2026-11-28T12:13:05.320521+00:00 Ubuntu systemd[2782]: Failed to start update-notifier-crash.service - Notification regarding a crash report.
+2026-11-28T12:14:10.124305+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T12:14:11.486802+00:00 Ubuntu gnome-shell[3121]: message repeated 3 times: [ Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)]
+2026-11-28T12:14:30.599613+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T12:15:03.582036+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T12:15:40.831817+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T12:15:45.981089+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T12:15:52.350552+00:00 Ubuntu gnome-shell[3121]: message repeated 2 times: [ Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)]
+2026-11-28T12:20:05.424967+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: failed to get driver name for fd -1
+2026-11-28T12:20:05.426758+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-28T12:20:05.426811+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: failed to get driver name for fd -1
+2026-11-28T12:20:05.473160+00:00 Ubuntu org.gnome.Ptyxis[6666]: MESA: error: ZINK: failed to choose pdev
+2026-11-28T12:20:05.474654+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:42:50.538246+00:00 Ubuntu google-chrome.desktop[4423]: [4413:4447:1128/124250.533320:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:474] ConnectionHandler failed with net error: -2
+2026-11-28T13:23:49.848584+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T13:23:52.904455+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T13:24:50.269627+00:00 Ubuntu gnome-shell[3121]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012(No stack trace)
+2026-11-28T15:00:33.689686+00:00 Ubuntu systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2026-11-28T15:00:33.689692+00:00 Ubuntu systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.689724+00:00 Ubuntu systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2026-11-28T15:00:33.689730+00:00 Ubuntu systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.689742+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2026-11-28T15:00:33.689764+00:00 Ubuntu systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.689779+00:00 Ubuntu systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2026-11-28T15:00:33.689785+00:00 Ubuntu systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.689798+00:00 Ubuntu systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2026-11-28T15:00:33.689820+00:00 Ubuntu systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.689834+00:00 Ubuntu systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2026-11-28T15:00:33.689840+00:00 Ubuntu systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2026-11-28T15:00:33.785609+00:00 Ubuntu kernel: KHO: Failed to reserve lowmem scratch buffer
+2026-11-28T15:00:33.785609+00:00 Ubuntu kernel: KHO: Failed to reserve scratch area, disabling kexec handover
+2026-11-28T15:00:33.803259+00:00 Ubuntu kernel: vboxguest: module verification failed: signature and/or required key missing - tainting kernel
+2026-11-28T15:00:35.746421+00:00 Ubuntu alsactl[1338]: alsa-lib main.c:1804:(snd_use_case_mgr_open) [error.ucm] failed to import hw:0 use case configuration -2
+2026-11-28T15:00:38.266112+00:00 Ubuntu systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+2026-11-28T15:00:40.802121+00:00 Ubuntu NetworkManager[1302]: <info>  [1795878040.8019] failed to open /run/network/ifstate
+2026-11-28T15:00:43.561828+00:00 Ubuntu systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+2026-11-28T15:00:44.347542+00:00 Ubuntu systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-11-28T15:01:02.679732+00:00 Ubuntu wireplumber[1877]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-11-28T15:01:09.925494+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:09.937901+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:09.947633+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:09.969058+00:00 Ubuntu gnome-shell[1996]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-28T15:01:11.648896+00:00 Ubuntu colord[2051]: failed to get edid data: EDID length is too small
+2026-11-28T15:01:18.834057+00:00 Ubuntu gsd-sharing[2112]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-28T15:01:23.258837+00:00 Ubuntu gsd-usb-protection[2118]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-28T15:01:23.412507+00:00 Ubuntu gsd-media-keys[2108]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-28T15:01:23.423780+00:00 Ubuntu gsd-media-keys[2108]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-28T15:03:41.229814+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:03:41.233538+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:03:41.240167+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:03:41.248595+00:00 Ubuntu gnome-shell[3202]: Failed to initialize accelerated iGPU/dGPU framebuffer sharing: Not hardware accelerated
+2026-11-28T15:03:43.669037+00:00 Ubuntu gnome-session-service[3193]: Could not create transient scope for PID 3382: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-11-28T15:03:44.459146+00:00 Ubuntu systemd[2860]: app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-3412.scope: Failed with result 'resources'.
+2026-11-28T15:03:44.459643+00:00 Ubuntu systemd[2860]: Failed to start app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-3412.scope - Application launched by gnome-session-service.
+2026-11-28T15:03:44.909298+00:00 Ubuntu gsd-keyboard[3388]: g_variant_unref: assertion 'value != NULL' failed
+2026-11-28T15:03:45.038448+00:00 Ubuntu gsd-sharing[3449]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-11-28T15:03:46.109184+00:00 Ubuntu gsd-usb-protection[3454]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-11-28T15:03:46.266123+00:00 Ubuntu gsd-media-keys[3408]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-11-28T15:03:46.266549+00:00 Ubuntu gsd-media-keys[3408]: Failed to grab accelerator for keybinding settings:hibernate
+2026-11-28T15:03:46.391217+00:00 Ubuntu systemd[1806]: xdg-document-portal.service: Failed to kill control group /user.slice/user-60578.slice/user@60578.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted

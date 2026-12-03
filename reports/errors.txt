@@ -1,0 +1,6 @@
+2026-11-27T09:39:14.674284+00:00 Ubuntu gnome-shell[4641]: Errors from xkbcomp are not fatal to the X server
+2026-11-27T15:27:51.421361+00:00 Ubuntu kernel: RAS: Correctable Errors collector initialized.
+2026-11-27T15:31:10.741530+00:00 Ubuntu gnome-shell[3991]: Errors from xkbcomp are not fatal to the X server
+2026-11-28T12:08:00.482339+00:00 Ubuntu kernel: RAS: Correctable Errors collector initialized.
+2026-11-28T12:08:46.534040+00:00 Ubuntu gnome-shell[4016]: Errors from xkbcomp are not fatal to the X server
+2026-11-28T15:00:33.802996+00:00 Ubuntu kernel: RAS: Correctable Errors collector initialized.

@@ -1,0 +1,73 @@
+2026-11-27T09:36:50.756827+00:00 Ubuntu systemd[1612]: ubuntu-insights-collect.service: (This warning is only shown for the first unit using IP firewalling.)
+2026-11-27T09:39:07.836095+00:00 Ubuntu systemd[3620]: ubuntu-insights-collect.service: (This warning is only shown for the first unit using IP firewalling.)
+2026-11-27T09:39:09.941798+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:09.945758+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:09.948205+00:00 Ubuntu gnome-shell[3999]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T09:39:14.673205+00:00 Ubuntu gnome-shell[4641]: > Warning:          Unsupported maximum keycode 708, clipping.
+2026-11-27T09:39:14.673478+00:00 Ubuntu gnome-shell[4641]: > Warning:          Virtual modifier Hyper multiply defined
+2026-11-27T09:39:14.673701+00:00 Ubuntu gnome-shell[4641]: > Warning:          Virtual modifier ScrollLock multiply defined
+2026-11-27T09:39:15.146161+00:00 Ubuntu gnome-shell[4706]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-11-27T09:39:15.146355+00:00 Ubuntu gnome-shell[4706]: libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+2026-11-27T09:39:36.343440+00:00 Ubuntu update-notifier.desktop[4602]: WARNING:root:timeout reached, exiting
+2026-11-27T09:39:54.136161+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T09:39:54.136787+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-27T09:39:54.137021+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T09:39:54.162804+00:00 Ubuntu org.gnome.Ptyxis[5238]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:27:50.966197+00:00 Ubuntu apparmor.systemd[662]: Warning: found usr.sbin.sssd in /etc/apparmor.d/force-complain, forcing complain mode
+2026-11-27T15:27:50.966204+00:00 Ubuntu apparmor.systemd[662]: Warning from /etc/apparmor.d (/etc/apparmor.d/usr.sbin.sssd line 69): Caching disabled for: 'usr.sbin.sssd' due to force complain
+2026-11-27T15:27:51.562486+00:00 Ubuntu kernel: WARNING: kernel/rcu/tree_plugin.h:823 at rcu_sched_clock_irq+0x390/0x3a0, CPU#3: (udev-worker)/253
+2026-11-27T15:28:19.644549+00:00 Ubuntu unattended-upgrade-shutdown[1432]: /usr/share/unattended-upgrades/unattended-upgrade-shutdown:250: PyGIDeprecationWarning: GLib.unix_signal_add is deprecated; use GLibUnix.signal_add instead
+2026-11-27T15:28:20.636339+00:00 Ubuntu snapd[807]: autorepair.go:177: WARNING: the system booted with an old initrd without unlocked status reporting
+2026-11-27T15:28:35.110937+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:28:35.122982+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:28:35.143130+00:00 Ubuntu gnome-shell[2020]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.197530+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.200071+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:05.201567+00:00 Ubuntu gnome-shell[3104]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:31:10.739290+00:00 Ubuntu gnome-shell[3991]: > Warning:          Unsupported maximum keycode 708, clipping.
+2026-11-27T15:31:10.740509+00:00 Ubuntu gnome-shell[3991]: > Warning:          Virtual modifier Hyper multiply defined
+2026-11-27T15:31:10.741122+00:00 Ubuntu gnome-shell[3991]: > Warning:          Virtual modifier ScrollLock multiply defined
+2026-11-27T15:31:10.809085+00:00 Ubuntu gnome-shell[3953]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-11-27T15:31:10.809648+00:00 Ubuntu gnome-shell[3953]: libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+2026-11-27T15:31:22.009554+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T15:31:22.010709+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-27T15:31:22.010774+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: failed to get driver name for fd -1
+2026-11-27T15:31:22.039448+00:00 Ubuntu org.gnome.Ptyxis[4227]: libEGL warning: egl: failed to create dri2 screen
+2026-11-27T15:32:11.349304+00:00 Ubuntu systemd[2755]: ubuntu-insights-collect.service: (This warning is only shown for the first unit using IP firewalling.)
+2026-11-27T16:41:58.110412+00:00 Ubuntu gnome-shell[3104]: DING: (gjs:5298): GVFS-RemoteVolumeMonitor-WARNING **: 16:41:57.971: Owner of volume monitor org.gtk.vfs.GoaVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+2026-11-27T16:41:58.110727+00:00 Ubuntu gnome-shell[3104]: DING: (gjs:5298): GVFS-RemoteVolumeMonitor-WARNING **: 16:41:57.976: Owner of volume monitor org.gtk.vfs.AfcVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+2026-11-27T16:41:58.110946+00:00 Ubuntu gnome-shell[3104]: DING: (gjs:5298): GVFS-RemoteVolumeMonitor-WARNING **: 16:41:57.987: Owner of volume monitor org.gtk.vfs.GPhoto2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+2026-11-27T16:41:58.111292+00:00 Ubuntu gnome-shell[3104]: DING: (gjs:5298): GVFS-RemoteVolumeMonitor-WARNING **: 16:41:58.003: Owner of volume monitor org.gtk.vfs.MTPVolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+2026-11-27T16:41:58.519055+00:00 Ubuntu gnome-shell[3104]: DING: (gjs:5298): GVFS-RemoteVolumeMonitor-WARNING **: 16:41:58.345: Owner of volume monitor org.gtk.vfs.UDisks2VolumeMonitor disconnected from the bus; removing drives/volumes/mounts
+2026-11-28T12:08:00.478671+00:00 Ubuntu apparmor.systemd[684]: Warning: found usr.sbin.sssd in /etc/apparmor.d/force-complain, forcing complain mode
+2026-11-28T12:08:00.478677+00:00 Ubuntu apparmor.systemd[684]: Warning from /etc/apparmor.d (/etc/apparmor.d/usr.sbin.sssd line 69): Caching disabled for: 'usr.sbin.sssd' due to force complain
+2026-11-28T12:08:02.844290+00:00 Ubuntu unattended-upgrade-shutdown[1331]: /usr/share/unattended-upgrades/unattended-upgrade-shutdown:250: PyGIDeprecationWarning: GLib.unix_signal_add is deprecated; use GLibUnix.signal_add instead
+2026-11-28T12:08:03.320831+00:00 Ubuntu snapd[857]: autorepair.go:177: WARNING: the system booted with an old initrd without unlocked status reporting
+2026-11-28T12:08:07.468092+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:07.471290+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:07.473989+00:00 Ubuntu gnome-shell[2075]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.039426+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.041612+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:26.044126+00:00 Ubuntu gnome-shell[3121]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:08:46.440357+00:00 Ubuntu gnome-shell[4016]: > Warning:          Unsupported maximum keycode 708, clipping.
+2026-11-28T12:08:46.524557+00:00 Ubuntu gnome-shell[4016]: > Warning:          Virtual modifier Hyper multiply defined
+2026-11-28T12:08:46.526151+00:00 Ubuntu gnome-shell[4016]: > Warning:          Virtual modifier ScrollLock multiply defined
+2026-11-28T12:08:51.050044+00:00 Ubuntu gnome-shell[4127]: libEGL warning: DRI3 error: Could not get DRI3 device
+2026-11-28T12:08:51.051116+00:00 Ubuntu gnome-shell[4127]: libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+2026-11-28T12:13:00.178042+00:00 Ubuntu systemd[2782]: ubuntu-insights-collect.service: (This warning is only shown for the first unit using IP firewalling.)
+2026-11-28T12:20:05.424967+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: failed to get driver name for fd -1
+2026-11-28T12:20:05.426758+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: MESA-LOADER: failed to retrieve device information
+2026-11-28T12:20:05.426811+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: failed to get driver name for fd -1
+2026-11-28T12:20:05.474654+00:00 Ubuntu org.gnome.Ptyxis[6666]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T12:54:22.178302+00:00 Ubuntu systemctl[8124]: Warning: The unit file, source configuration file or drop-ins of cups.service changed on disk. Run 'systemctl daemon-reload' to reload units.
+2026-11-28T15:00:33.688634+00:00 Ubuntu apparmor.systemd[668]: Warning: found usr.sbin.sssd in /etc/apparmor.d/force-complain, forcing complain mode
+2026-11-28T15:00:33.688640+00:00 Ubuntu apparmor.systemd[668]: Warning from /etc/apparmor.d (/etc/apparmor.d/usr.sbin.sssd line 69): Caching disabled for: 'usr.sbin.sssd' due to force complain
+2026-11-28T15:00:33.803367+00:00 Ubuntu kernel: WARNING: kernel/rcu/tree_plugin.h:823 at rcu_sched_clock_irq+0x390/0x3a0, CPU#1: (udev-worker)/271
+2026-11-28T15:00:47.590289+00:00 Ubuntu unattended-upgrade-shutdown[1534]: /usr/share/unattended-upgrades/unattended-upgrade-shutdown:250: PyGIDeprecationWarning: GLib.unix_signal_add is deprecated; use GLibUnix.signal_add instead
+2026-11-28T15:01:09.925494+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:09.937901+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:09.947633+00:00 Ubuntu gnome-shell[1996]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:01:34.409831+00:00 Ubuntu snapd[1170]: autorepair.go:324: WARNING: the system booted with an old initrd without unlocked status reporting
+2026-11-28T15:03:41.229814+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:03:41.233538+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
+2026-11-28T15:03:41.240167+00:00 Ubuntu gnome-shell[3202]: libEGL warning: egl: failed to create dri2 screen
